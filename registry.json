@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "plugins": [
+    {
+      "id": "qwenwork",
+      "name": "QWork OAuth",
+      "description": "QwenWork provider for CLIProxyAPI with OAuth device login, 14 native models, streaming tools and images, quota lookup, and a management panel that reads accounts through host auth callbacks so it also works in cloud / Docker deployments. Ships macOS, Linux and Windows builds (amd64 and arm64).",
+      "author": "baize7815",
+      "version": "0.3.0",
+      "repository": "https://github.com/baize7815/cpa-plugin-qwork-oauth",
+      "logo": "https://raw.githubusercontent.com/baize7815/cpa-plugin-qwork-oauth/main/assets/icon.png?v=2",
+      "homepage": "https://github.com/baize7815/cpa-plugin-qwork-oauth",
+      "license": "MIT",
+      "tags": [
+        "Provider",
+        "Auth",
+        "Quota"
+      ],
+      "locales": {
+        "zh-CN": {
+          "name": "QWork OAuth（云端面板修复版）",
+          "description": "将千问办公（QwenWork）接入 CLIProxyAPI：OAuth 设备码登录、14 个模型、流式与工具调用、图片输入和额度查询。v0.3.0 修复云端 / Docker 部署下插件独立面板读不到账号与额度的问题（改为通过宿主凭据接口读取，并在令牌过期时自动续期）。",
+          "tags": [
+            "提供商",
+            "OAuth",
+            "额度",
+            "云端部署"
+          ]
+        }
+      }
+    }
+  ]
+}
